@@ -136,8 +136,12 @@ header{position:sticky;top:0;z-index:60;background:color-mix(in srgb, var(--bg) 
 .status b{color:var(--ink)}
 h1{font-size:clamp(34px,4.8vw,54px);font-weight:800;line-height:1.12;margin:18px 0 16px}
 h1 em{font-style:normal;color:var(--orange)}
-.hero-copy p.lead{font-size:17.5px;color:var(--muted);margin:0 0 26px;max-width:540px;line-height:1.65}
+.hero-copy p.lead{font-size:17.5px;color:var(--muted);margin:0 0 18px;max-width:540px;line-height:1.65}
 .hero-copy p.lead strong{color:var(--ink)}
+.hero-hook{background:var(--orange-soft);border:1px solid color-mix(in srgb, var(--orange) 28%, transparent);border-radius:14px;padding:15px 17px;margin:0 0 24px;max-width:540px;font-size:15px;line-height:1.62;color:var(--muted)}
+.hero-hook strong{color:var(--orange-dark);font-weight:800}
+:root[data-theme="dark"] .hero-hook strong{color:#ffb38a}
+@media(max-width:700px){.hero-hook{font-size:14.5px;padding:13px 15px;margin-bottom:18px;max-width:none}}
 .hero-cta{display:flex;gap:12px;flex-wrap:wrap}
 @media(max-width:480px){.hero-cta .btn{flex:1 1 100%}}
 .hero-trust{list-style:none;margin:28px 0 0;padding:22px 0 0;border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
@@ -528,6 +532,7 @@ footer h4{color:#fff;font-size:15px;font-weight:800;margin:4px 0 14px}
           <span class="status" id="statusBadge"><span class="dot"></span><span id="statusText">Senin–Sabtu 07.00–17.00 WIB • Karawaci</span></span>
           <h1>Mobil penyok atau mesin bermasalah? <em>Beres di A3.</em></h1>
           <p class="lead">Kami mengerjakan cat &amp; ngesol, ketok-las, perbaikan kecelakaan, dan mesin di Karawaci, Tangerang. Kirim foto kerusakannya lewat WhatsApp, nanti kami bantu hitungkan estimasinya.</p>
+          <p class="hero-hook"><strong>Takut hasil catnya belang?</strong> Mixing warna cat body kami sesuaikan dengan panel sebelahnya — bukan cuma mengandalkan kode warna, karena cat lama biasanya sudah bergeser kena matahari. Dites spray dulu sebelum dispray ke panel, lalu dipoles supaya sambungannya menyatu.</p>
           <div class="hero-cta">
             <a class="btn btn-wa" href="#estimasi"><svg class="ic-fill"><use href="#i-wa"/></svg> Minta Estimasi Gratis</a>
             <a class="btn btn-outline" href="#layanan">Lihat Layanan</a>
@@ -558,12 +563,12 @@ footer h4{color:#fff;font-size:15px;font-weight:800;margin:4px 0 14px}
           <div class="ps-cell">
             <label>Langkah 2</label>
             <div class="amt">Pengecatan</div>
-            <p>Bagian lain ditutup masking, warna dicampur mengikuti warna bodi, lalu disemprot bertahap.</p>
+            <p>Bagian lain ditutup masking. Mixing warna cat body disesuaikan dengan panel sebelahnya dan dites spray dulu, baru dispray ke panel bertahap.</p>
           </div>
           <div class="ps-cell">
             <label>Langkah 3</label>
             <div class="amt">Poles</div>
-            <p>Setelah cat kering, dipoles supaya sambungan warna tidak belang dan permukaan kembali mengkilap.</p>
+            <p>Setelah cat kering, sambungan dipoles supaya menyatu dengan warna di sekitarnya dan permukaan kembali mengkilap.</p>
           </div>
         </div>
         <div class="ps-note">Baret kecil biasanya cukup ngesol di satu titik. Kalau kerusakannya sudah melebar, lebih rapi dicat satu panel penuh.</div>
@@ -585,7 +590,7 @@ footer h4{color:#fff;font-size:15px;font-weight:800;margin:4px 0 14px}
           <div class="svc-body">
             <span class="tag">Paling sering dipesan</span>
             <h3>Cat Mobil &amp; Ngesol</h3>
-            <p>Cat ulang per panel, cat spot kecil (ngesol) untuk baret / lecet, sampai poles agar warna kembali menyatu.</p>
+            <p>Cat ulang per panel, ngesol untuk baret / lecet, sampai poles. Warnanya disesuaikan dengan panel sebelahnya — bukan berhenti di kode warna.</p>
             <ul>
               <li>Ngesol baret / lecet kecil <span class="dim">spot repair</span></li>
               <li>Cat ulang satu panel <span class="dim">panel penuh</span></li>
@@ -1563,9 +1568,9 @@ footer h4{color:#fff;font-size:15px;font-weight:800;margin:4px 0 14px}
         <p><strong>1. Tanda karet wiper sudah minta ganti</strong></p>
         <p>Sapuan meninggalkan garis atau bercak air yang tidak terhapus, karet terlihat retak, sobek, atau tepinya tidak rata. Bunyi berdecit dan gerakan tersendat juga tanda karet sudah mengeras karena panas matahari dan usia. Umumnya karet wiper diganti setiap 6–12 bulan, tergantung pemakaian dan apakah mobil sering parkir di tempat terbuka.</p>
         <p><strong>2. Jangan menyalakan wiper di kaca kering</strong></p>
-        <p>Menyalakan wiper saat kaca kering dan berdebu membuat karet cepat aus dan bisa menggores kaca. Semprotkan air wiper dulu sebelum menyapu, terutama setelah mobil parkir lama. Debu dan pasir halus di kaca sebaiknya dibersihkan dengan lap basah, bukan disapu kering.</p>
+        <p>Menyalakan wiper saat kaca kering dan berdebu membuat karet cepat aus dan bisa menggores kaca. Spray air wiper dulu sebelum menyapu, terutama setelah mobil parkir lama. Debu dan pasir halus di kaca sebaiknya dibersihkan dengan lap basah, bukan disapu kering.</p>
         <p><strong>3. Cek air wiper dan noselnya</strong></p>
-        <p>Pastikan tabung air wiper terisi cairan yang sesuai, bukan hanya air keran yang bisa meninggalkan kerak dan menyumbat nosel. Kalau semprotan lemah atau arahnya meleset, nosel mungkin tersumbat kotoran dan perlu dibersihkan. Air wiper yang habis di tengah hujan deras sangat merepotkan, jadi biasakan mengeceknya bersamaan dengan air radiator.</p>
+        <p>Pastikan tabung air wiper terisi cairan yang sesuai, bukan hanya air keran yang bisa meninggalkan kerak dan menyumbat nosel. Kalau spray-nya lemah atau arahnya meleset, nosel mungkin tersumbat kotoran dan perlu dibersihkan. Air wiper yang habis di tengah hujan deras sangat merepotkan, jadi biasakan mengeceknya bersamaan dengan air radiator.</p>
         <p><strong>4. Rawat kaca depan sekalian</strong></p>
         <p>Kaca yang berjamur membuat sapuan wiper tidak maksimal dan pandangan silau saat malam hujan. Bersihkan kaca secara berkala dan hindari menempelkan stiker atau aksesori di area sapuan wiper. Kalau kaca sudah baret halus, konsultasikan dulu sebelum dipoles supaya tidak makin parah.</p>
         <p><strong>Penutup</strong></p>
@@ -1867,9 +1872,9 @@ footer h4{color:#fff;font-size:15px;font-weight:800;margin:4px 0 14px}
         <p><strong>1. Tanda karet pintu mulai rusak</strong></p>
         <p>Periksa karet di sekeliling pintu: kalau sudah keras, retak-retak, gepeng, sobek, atau lepas dari dudukannya, itu tanda umurnya habis. Gejala lain yang mudah dirasakan adalah suara jalan dan angin makin masuk, debu cepat menumpuk di sela pintu, AC terasa kurang dingin, dan air hujan merembes ke dalam. Mobil yang sering parkir di tempat panas di Tangerang dan Karawaci biasanya karetnya lebih cepat mengeras karena terus terkena matahari.</p>
         <p><strong>2. Kenapa jangan dibiarkan?</strong></p>
-        <p>Rembesan air yang dibiarkan bisa membuat karpet lembap, bau apek, dan lantai mobil berkarat dari dalam tanpa terlihat. Celah pintu juga membuat kabin lebih berisik dan kerja AC lebih berat. Kabar baiknya, kerusakan ini biasanya mudah dicek: tutup pintu, lalu perhatikan apakah ada celah cahaya, dan semprot air perlahan di sekitar pintu untuk melihat titik rembesnya. Jangan langsung mengganti semua karet, karena sumber bocor kadang hanya dari satu sisi atau dari saluran pembuangan yang tersumbat.</p>
+        <p>Rembesan air yang dibiarkan bisa membuat karpet lembap, bau apek, dan lantai mobil berkarat dari dalam tanpa terlihat. Celah pintu juga membuat kabin lebih berisik dan kerja AC lebih berat. Kabar baiknya, kerusakan ini biasanya mudah dicek: tutup pintu, lalu perhatikan apakah ada celah cahaya, dan spray air perlahan di sekitar pintu untuk melihat titik rembesnya. Jangan langsung mengganti semua karet, karena sumber bocor kadang hanya dari satu sisi atau dari saluran pembuangan yang tersumbat.</p>
         <p><strong>3. Ganti yang sesuai bentuk aslinya</strong></p>
-        <p>Setiap mobil punya profil karet yang berbeda, ada yang menempel dengan klip, ada yang masuk ke rel, ada pula yang dilem. Karena itu, ukur dan cocokkan bentuk karet lama sebelum membeli pengganti, jangan hanya mengandalkan kemiripan sekilas. Karet universal bisa jadi pilihan bila profilnya benar-benar sama, tetapi pemasangannya tetap harus rapat di semua sudut supaya tidak bocor lagi. Setelah terpasang, uji dengan semprotan air dan dengarkan bunyi angin saat mobil berjalan.</p>
+        <p>Setiap mobil punya profil karet yang berbeda, ada yang menempel dengan klip, ada yang masuk ke rel, ada pula yang dilem. Karena itu, ukur dan cocokkan bentuk karet lama sebelum membeli pengganti, jangan hanya mengandalkan kemiripan sekilas. Karet universal bisa jadi pilihan bila profilnya benar-benar sama, tetapi pemasangannya tetap harus rapat di semua sudut supaya tidak bocor lagi. Setelah terpasang, uji dengan spray air dan dengarkan bunyi angin saat mobil berjalan.</p>
         <p><strong>Penutup</strong></p>
         <p>Karet pintu yang sehat membuat kabin lebih senyap, kering, dan nyaman. Kalau pintumu mulai berisik, rembes saat hujan, atau harus dibanting supaya rapat, periksakan ke bengkel mobil Karawaci: Bengkel Mobil A3 di Jl. Padasuka I No.6 Karawaci — buka Senin–Sabtu 07.00–17.00. Kami juga melayani bengkel cat mobil Tangerang, termasuk ngesol mobil Tangerang untuk baret dan lecet ringan. Konsultasi dulu lewat WhatsApp <a href="https://wa.me/62895332501682" target="_blank" rel="noopener" style="font-weight:700;color:var(--orange)">0895332501682</a>.</p>
       </div>
@@ -1925,7 +1930,7 @@ footer h4{color:#fff;font-size:15px;font-weight:800;margin:4px 0 14px}
         <p>Baret jarang datang sendirian. Seringnya ada penyok tipis di titik yang sama, bekas kesenggol tiang parkir atau pintu mobil sebelah. Penyok itu diketok dan diratakan dulu sebelum dempul, karena dempul tebal buat menutup penyok hasilnya gelombang dan gampang retak.</p>
         <p>Di Bengkel Mobil A3, ngesol ringan yang tidak terlalu parah umumnya sekitar Rp250 ribu. Kalau ada penyok tipis yang harus diketok dan didempul, kisarannya Rp300–350 ribu. Cat satu panel penuh mulai Rp500 ribu, dan bisa sampai Rp800 ribu untuk mobil mewah. Angka pastinya tergantung kondisi panelnya, makanya foto kerusakan jauh lebih berguna daripada menebak dari cerita.</p>
         <p>Warna juga ikut menentukan. Putih solid relatif gampang disamakan. Warna metalik atau mutiara butuh blending lebih lebar ke panel tetangga supaya sambungannya tidak kelihatan belang, apalagi kalau cat aslinya sudah pudar kena matahari bertahun-tahun. Panel yang sudah pernah dicat berulang juga lebih rewel, lapisan lamanya kadang harus dikupas dulu.</p>
-        <p>Posisi baretnya sendiri berpengaruh. Baret di tengah pintu lebih leluasa dikerjakan daripada baret pas di garis lekukan bodi atau dekat karet kaca, yang area semprotnya sempit dan masking-nya lebih lama.</p>
+        <p>Posisi baretnya sendiri berpengaruh. Baret di tengah pintu lebih leluasa dikerjakan daripada baret pas di garis lekukan bodi atau dekat karet kaca, yang area spray-nya sempit dan masking-nya lebih lama.</p>
         <p>Jadi sebelum tanya harga ngesol mobil Tangerang, foto dulu baretnya dari dekat dan dari agak jauh, biar kelihatan penyok dan posisi panelnya. Kirim ke WhatsApp <a href="https://wa.me/62895332501682" target="_blank" rel="noopener" style="font-weight:700;color:var(--orange)">0895332501682</a>, nanti kami lihat masih bisa poles, cukup ngesol, atau memang harus satu panel. Bengkel Mobil A3 ini bengkel mobil Karawaci sekaligus bengkel cat mobil Tangerang di Jl. Padasuka I No.6 Karawaci, buka Senin–Sabtu 07.00–17.00, antar-jemput gratis.</p>
       </div>
       <div class="art-cta">
